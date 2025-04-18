@@ -19,6 +19,7 @@
 - 用词更改，所有的“**贸易**(Trade)” 改为 “**交易**”
 - 派系名更改，**范贡** → **范贡森林**
 - 方块名更改，**矮人石柱** → **矮人柱**
+- 生物名更改，**南蛮子王者** → **哈拉德冠军**
 
 ## 三、头衔名调整
 [详细头衔更正改动记录](https://github.com/ArchiDreamZ/LotRMC-Legacy-Translations-Personal_Edit/wiki/%E5%A4%B4%E8%A1%94%E6%9B%B4%E6%AD%A3)
